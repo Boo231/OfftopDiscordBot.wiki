@@ -1,0 +1,12 @@
+Welcome to the OfftopDiscordBot wiki!
+
+BEFORE RUNNING:
+In the "ReactionRecivedEvent" file, specify the ID of the reaction that you will use as a counter. In the same file, one line below, specify the number of responses that you need to dial to delete the message. BE CAREFUL, the default value is "1".
+
+In the "ReadyEvent" file, specify your default channel ID. A message about the bot's readiness will be sent there. This message is deleted after the same period of time as any other message from this bot.
+
+In the" Secret " file, specify your TOKEN.
+
+In the" CleanBotMessageEvent " file, specify the necessary delay before deleting the message and the ID of your bot.
+
+When creating a bot on the Discord Developer site, don't forget to check the "PRESENCE INTENT" and "SERVER MEMBERS INTENT" boxes. Also grant the bot Administrator-level access or the necessary permissions.
